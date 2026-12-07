@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karadeniz Teknik Üniversitesi | Resmi Web Arayüzü</title>
+    <!-- Seçkin ve Estetik Google Fontları -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- İkon Kütüphanesi -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Harici CSS Dosyası -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER & ÜST MENÜ ================= -->
+    <header class="main-header">
+        <div class="nav-pill">
+            <!-- Sol Üst KTÜ Logosu -->
+            <a href="index.html" class="brand-logo">
+                <div class="logo-badge">
+                    <img src="img/ktu-logo.png" alt="KTÜ Logosu" class="ktu-logo-img">
+                </div>
+                <div class="logo-text">
+                    <span class="uni-title">KARADENİZ TEKNİK</span>
+                    <span class="uni-sub">ÜNİVERSİTESİ • 1955</span>
+                </div>
+            </a>
+
+            <!-- Saf CSS Mobil Menü Tetikleyici -->
+            <input type="checkbox" id="menu-toggle" class="hidden-control">
+            <label for="menu-toggle" class="mobile-toggle" aria-label="Menüyü Aç">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <!-- Üst Menü -->
+            <nav class="main-nav" aria-label="Ana Menü">
+                <ul class="nav-list">
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Üniversitemiz <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Tarihçe ve Kuruluş</a></li>
+                            <li><a href="#">Yönetim ve Senato</a></li>
+                            <li><a href="#">Misyon ve Vizyon</a></li>
+                            <li><a href="#">Sayılarla KTÜ</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Akademik <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Fakülteler</a></li>
+                            <li><a href="#">Enstitüler</a></li>
+                            <li><a href="#">Meslek Yüksekokulları</a></li>
+                            <li><a href="#">Akademik Takvim</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Öğrenci <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Öğrenci Bilgi Sistemi (BYSS)</a></li>
+                            <li><a href="#">Erasmus+ Değişim Programı</a></li>
+                            <li><a href="#">Öğrenci Kulüpleri</a></li>
+                            <li><a href="#">Yemekhane ve Yurtlar</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Araştırma <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Araştırma Merkezleri</a></li>
+                            <li><a href="#">Teknoloji Transfer Ofisi</a></li>
+                            <li><a href="#">Bilimsel Yayınlar</a></li>
+                            <li><a href="#">Merkez Kütüphane</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Kampüste Yaşam <i class="fa-solid fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Kültür, Sanat ve Spor</a></li>
+                            <li><a href="#">Sağlık ve Rehberlik</a></li>
+                            <li><a href="#">Sosyal Tesisler</a></li>
+                            <li><a href="#">Trabzon'da Yaşam</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- ARAMA & FİLTRELEME BUTONU + SAĞ AKSİYON -->
+            <div class="nav-actions">
+                <div class="search-filter-box">
+                    <input type="checkbox" id="search-toggle" class="hidden-control">
+                    <label for="search-toggle" class="btn-search-filter" title="Arama ve Filtreleme">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>Ara / Filtrele</span>
+                    </label>
+
+                    <!-- Açılır Arama & Filtreleme Paneli (Saf CSS) -->
+                    <div class="search-dropdown-panel">
+                        <div class="search-input-row">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" placeholder="Bölüm, fakülte veya duyuru ara..." aria-label="Site İçi Arama">
+                        </div>
+                        <span class="filter-title"><i class="fa-solid fa-sliders"></i> Kategoriye Göre Filtrele</span>
+                        <div class="filter-chips">
+                            <a href="#fakulteler" class="filter-chip">Fakülteler</a>
+                            <a href="#haberler" class="filter-chip">Haberler</a>
+                            <a href="#basarilar" class="filter-chip">Akademik Başarı</a>
+                            <a href="#tarihce" class="filter-chip">Tarihçe</a>
+                            <a href="#iletisim" class="filter-chip">İletişim</a>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="#haberler" class="btn-soft-green">Kampüsü Keşfet</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================= 1. BÖLÜM: SOLA HİZALI YANA KAYDIRMALI SLIDER ================= -->
+        <section class="hero-slider" aria-label="KTÜ Tanıtım Slider">
+            
+            <input type="radio" name="hero-slider" id="slide-1" class="hidden-control" checked>
+            <input type="radio" name="hero-slider" id="slide-2" class="hidden-control">
+            <input type="radio" name="hero-slider" id="slide-3" class="hidden-control">
+            <input type="radio" name="hero-slider" id="slide-4" class="hidden-control">
+            <input type="radio" name="hero-slider" id="slide-5" class="hidden-control">
+
+            <div class="slides-track">
+                
+                <!-- SLIDE 1: VİDEO (video/ktu-video.mp4) -->
+                <div class="slide s1">
+                    <div class="media-wrapper">
+                        <video autoplay muted loop playsinline class="hero-media">
+                            <source src="video/ktu-video.mp4" type="video/mp4">
+                            Tarayıcınız video etiketini desteklemiyor.
+                        </video>
+                        <div class="gradient-overlay"></div>
+                    </div>
+                    <div class="hero-content">
+                        <span class="badge-pill"><i class="fa-solid fa-sparkles"></i> 1955'ten Geleceğe Bilim Köprüsü</span>
+                        <h1 class="font-syne">Karadeniz'in Kıyısında<br><span class="text-green">Sınırları Aşan</span> Bilim.</h1>
+                        <p>Türkiye'nin köklü araştırma üniversitesinde yenilikçi laboratuvarlar, yeşil kampüs yaşamı ve küresel vizyonla geleceğini şekillendir.</p>
+                        <div class="hero-buttons">
+                            <a href="#haberler" class="btn-primary-green">Güncel Haberler <i class="fa-solid fa-arrow-right"></i></a>
+                            <a href="#tarihce" class="btn-glass-navy">Tarihçemiz</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2: PATİLİ DOSTLAR (img/ktu-kopek.jpeg) -->
+                <div class="slide s2">
+                    <div class="media-wrapper">
+                        <img src="img/ktu-kopek.jpeg" alt="KTÜ Kampüsünde Patili Dostumuz" class="hero-media">
+                        <div class="gradient-overlay"></div>
+                    </div>
+                    <div class="hero-content">
+                        <span class="badge-pill badge-warm"><i class="fa-solid fa-paw"></i> Doğa ve Can Dostu Kampüs</span>
+                        <h1 class="font-cormorant">KTÜ'de Havalar Isınınca<br><span class="text-mint">Patili Dostlarımızın</span> Keyfi Yerine Geldi.</h1>
+                        <p>Kanuni Kampüsü'nün yemyeşil çimlerinde bahar güneşinin tadını çıkaran sevimli dostlarımız, kampüs huzurunun en tatlı parçası.</p>
+                        <div class="hero-buttons">
+                            <a href="#haberler" class="btn-primary-green">Kampüsten Kareler</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3: KIŞ KAMPÜSÜ (img/ktu-kar.jpeg) -->
+                <div class="slide s3">
+                    <div class="media-wrapper">
+                        <img src="img/ktu-kar.jpeg" alt="KTÜ Kampüsünde Kar Manzarası" class="hero-media">
+                        <div class="gradient-overlay"></div>
+                    </div>
+                    <div class="hero-content">
+                        <span class="badge-pill badge-ice"><i class="fa-solid fa-snowflake"></i> Kış Hatıraları</span>
+                        <h1 class="font-outfit">KTÜ'de Geçen Yıl<br><span class="text-ice">Bu Zamanlar...</span></h1>
+                        <p>Çam ağaçlarının beyaz örtüyle buluştuğu o eşsiz kış günlerinde kampüs yolları kartpostalları aratmayan bir sessizliğe bürünmüştü.</p>
+                        <div class="hero-buttons">
+                            <a href="#tarihce" class="btn-glass-navy">Kampüs Kültürümüz</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 4: ŞENLİK ALANI (img/senlik-alani.jpeg) -->
+                <div class="slide s4">
+                    <div class="media-wrapper">
+                        <img src="img/senlik-alani.jpeg" alt="KTÜ Şenlik Alanı Akşamı" class="hero-media">
+                        <div class="gradient-overlay"></div>
+                    </div>
+                    <div class="hero-content">
+                        <span class="badge-pill"><i class="fa-solid fa-music"></i> Gençlik ve Enerji</span>
+                        <h1 class="font-syne">Yıldızların Altında<br><span class="text-green">Mutlu Öğrenciler,</span> Unutulmaz Akşamlar.</h1>
+                        <p>Şenlik alanının ışıkları yandığında derslerin yorgunluğu yerini müziğe, sohbete ve ömür boyu sürecek dostluklara bırakıyor.</p>
+                        <div class="hero-buttons">
+                            <a href="#basarilar" class="btn-primary-green">Başarılarımızı Gör</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 5: KÜTÜPHANE & DENİZ (img/kutuphane.jpeg) -->
+                <div class="slide s5">
+                    <div class="media-wrapper">
+                        <img src="img/kutuphane.jpeg" alt="KTÜ Kütüphane ve Deniz Manzarası" class="hero-media">
+                        <div class="gradient-overlay"></div>
+                    </div>
+                    <div class="hero-content">
+                        <span class="badge-pill badge-sky"><i class="fa-solid fa-book-open"></i> Mavi ile Yeşilin Buluşması</span>
+                        <h1 class="font-cormorant">Karadeniz Mavisine Karşı<br><span class="text-sky">Bilgiye Açılan</span> Pencere.</h1>
+                        <p>Kütüphane terasından uçsuz bucaksız Karadeniz ufkuna bakarken hem ilham alıyor hem de geleceğin projelerini tasarlıyoruz.</p>
+                        <div class="hero-buttons">
+                            <a href="#iletisim" class="btn-glass-navy">Bize Ulaşın</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- SAĞ VE SOL KAYDIRMA OKLARI -->
+            <div class="slider-arrows">
+                <label for="slide-5" class="arrow prev p1" aria-label="Önceki"><i class="fa-solid fa-chevron-left"></i></label>
+                <label for="slide-2" class="arrow next n1" aria-label="Sonraki"><i class="fa-solid fa-chevron-right"></i></label>
+
+                <label for="slide-1" class="arrow prev p2" aria-label="Önceki"><i class="fa-solid fa-chevron-left"></i></label>
+                <label for="slide-3" class="arrow next n2" aria-label="Sonraki"><i class="fa-solid fa-chevron-right"></i></label>
+
+                <label for="slide-2" class="arrow prev p3" aria-label="Önceki"><i class="fa-solid fa-chevron-left"></i></label>
+                <label for="slide-4" class="arrow next n3" aria-label="Sonraki"><i class="fa-solid fa-chevron-right"></i></label>
+
+                <label for="slide-3" class="arrow prev p4" aria-label="Önceki"><i class="fa-solid fa-chevron-left"></i></label>
+                <label for="slide-5" class="arrow next n4" aria-label="Sonraki"><i class="fa-solid fa-chevron-right"></i></label>
+
+                <label for="slide-4" class="arrow prev p5" aria-label="Önceki"><i class="fa-solid fa-chevron-left"></i></label>
+                <label for="slide-1" class="arrow next n5" aria-label="Sonraki"><i class="fa-solid fa-chevron-right"></i></label>
+            </div>
+
+            <!-- Alt Konum Noktaları -->
+            <div class="slider-dots">
+                <label for="slide-1" class="dot d1" aria-label="1. Slayt"></label>
+                <label for="slide-2" class="dot d2" aria-label="2. Slayt"></label>
+                <label for="slide-3" class="dot d3" aria-label="3. Slayt"></label>
+                <label for="slide-4" class="dot d4" aria-label="4. Slayt"></label>
+                <label for="slide-5" class="dot d5" aria-label="5. Slayt"></label>
+            </div>
+        </section>
+
+        <!-- ================= 2. BÖLÜM: HABERLER (BALONCUK KARTLAR) ================= -->
+        <section id="haberler" class="section-container">
+            <div class="section-header">
+                <span class="sub-tag">Kampüsten Güncel Gelişmeler</span>
+                <h2>KTÜ <span class="text-green">Haberler</span></h2>
+            </div>
+
+            <div class="news-bubbles-grid">
+                <article class="news-bubble">
+                    <div class="bubble-top">
+                        <span class="bubble-tag">Teknoloji & Yapay Zeka</span>
+                        <span class="bubble-date">05 Aralık 2026</span>
+                    </div>
+                    <h3>KTÜ Öğrenci Topluluklarından Yapay Zeka ve Veri Bilimi Zirvesi</h3>
+                    <p class="news-excerpt">Mühendislik ve Yönetim Bilişim Sistemleri öğrencilerinin ortaklaşa düzenlediği zirvede sektör liderleri genç yazılımcılarla bir araya geldi.</p>
+                </article>
+
+                <article class="news-bubble">
+                    <div class="bubble-top">
+                        <span class="bubble-tag">Akademik Başarı</span>
+                        <span class="bubble-date">02 Aralık 2026</span>
+                    </div>
+                    <h3>Araştırma Üniversiteleri Performans Sıralamasında KTÜ Yükselişini Sürdürüyor</h3>
+                    <p class="news-excerpt">Uluslararası indeksli bilimsel yayınlar ve TÜBİTAK projelerindeki artış üniversitemizi üst sıralara taşıdı.</p>
+                </article>
+
+                <article class="news-bubble">
+                    <div class="bubble-top">
+                        <span class="bubble-tag">Sürdürülebilir Kampüs</span>
+                        <span class="bubble-date">28 Kasım 2026</span>
+                    </div>
+                    <h3>Kanuni Kampüsü İçin Yeni Yeşil Enerji ve Sıfır Atık Projesi Başlatıldı</h3>
+                    <p class="news-excerpt">Kampüs içerisindeki fakülte binalarında güneş enerjisi panelleri ve akıllı geri dönüşüm istasyonları devreye alınıyor.</p>
+                </article>
+
+                <article class="news-bubble">
+                    <div class="bubble-top">
+                        <span class="bubble-tag">Uluslararası Değişim</span>
+                        <span class="bubble-date">21 Kasım 2026</span>
+                    </div>
+                    <h3>2026-2027 Bahar Dönemi Erasmus+ Öğrenim Hareketliliği Sonuçları Açıklandı</h3>
+                    <p class="news-excerpt">Avrupa'nın seçkin üniversitelerinde eğitim görmeye hak kazanan öğrencilerimiz için oryantasyon toplantısı düzenlenecek.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= 3. BÖLÜM: BAŞARILARIMIZ (DOÇ. DR. FATİH GÜRCAN) ================= -->
+        <section id="basarilar" class="section-container">
+            <div class="section-header">
+                <span class="sub-tag">Akademik Gururumuz</span>
+                <h2><span class="text-green">Başarılarımız</span></h2>
+            </div>
+
+            <div class="achievement-showcase">
+                <div class="professor-photo-box">
+                    <img src="img/fatih-gurcan.jpg" alt="Doç. Dr. Fatih Gürcan" class="professor-img">
+                </div>
+                <div class="achievement-text">
+                    <span class="badge-pill"><i class="fa-solid fa-award"></i> Küresel Bilim Başarısı</span>
+                    <h3>Dünyanın En Etkili Bilim İnsanları Listesinde!</h3>
+                    <p class="achievement-main-p">
+                        Stanford Üniversitesi ve Elsevier iş birliğiyle hazırlanan <strong>"Dünyanın En Etkili Bilim İnsanları"</strong> listesine giren değerli hocamız <strong>Sayın Doç. Dr. Fatih Gürcan</strong>'ı üstün akademik çalışmaları ve bilim dünyasına kattığı değerli katkılarından dolayı gönülden tebrik ederiz.
+                    </p>
+                    <p class="achievement-sub-p">
+                        Veri madenciliği, makine öğrenmesi ve bilişim sistemleri alanındaki nitelikli araştırmalarıyla üniversitemizi uluslararası arenada gururla temsil etmeye devam ediyor.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 4. BÖLÜM: FAKÜLTELERİMİZ (NİŞ VİTRİN) ================= -->
+        <section id="fakulteler" class="section-container">
+            <div class="section-header">
+                <span class="sub-tag">Akademik Ekosistemimiz</span>
+                <h2>Öne Çıkan <span class="text-green">Fakültelerimiz</span></h2>
+            </div>
+
+            <div class="faculties-grid">
+                <!-- Fakülte 1: İİBF -->
+                <article class="faculty-card">
+                    <div class="faculty-header">
+                        <div class="faculty-icon-box">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <span class="faculty-year-badge">Kuruluş • 1978</span>
+                    </div>
+
+                    <h3>İktisadi ve İdari Bilimler Fakültesi</h3>
+                    <p class="faculty-desc">
+                        Dijital dönüşüm çağının yönetici ve veri analistlerini yetiştiren fakültemiz; bilişim sistemleri, finans, iktisat ve uluslararası ticaret alanlarında disiplinlerarası ve analitik bir vizyon sunar.
+                    </p>
+
+                    <div class="faculty-meta">
+                        <span><i class="fa-solid fa-layer-group"></i> 8 Lisans Bölümü</span>
+                        <span><i class="fa-solid fa-globe"></i> Çift Anadal & Erasmus+</span>
+                    </div>
+
+                    <div class="dept-pills">
+                        <span class="dept-tag">Yönetim Bilişim Sistemleri</span>
+                        <span class="dept-tag">İşletme</span>
+                        <span class="dept-tag">İktisat</span>
+                        <span class="dept-tag">Maliye</span>
+                        <span class="dept-tag">Uluslararası İlişkiler</span>
+                    </div>
+                </article>
+
+                <!-- Fakülte 2: Mühendislik Fakültesi -->
+                <article class="faculty-card">
+                    <div class="faculty-header">
+                        <div class="faculty-icon-box">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <span class="faculty-year-badge">Kuruluş • 1963</span>
+                    </div>
+
+                    <h3>Mühendislik Fakültesi</h3>
+                    <p class="faculty-desc">
+                        KTÜ'nün kuruluşundan bu yana teknoloji ve sanayi üretimine yön veren lokomotif fakültemiz; MÜDEK akreditasyonuna sahip bölümleri ve ileri Ar-Ge laboratuvarlarıyla küresel mühendisler yetiştirir.
+                    </p>
+
+                    <div class="faculty-meta">
+                        <span><i class="fa-solid fa-layer-group"></i> 11 Mühendislik Bölümü</span>
+                        <span><i class="fa-solid fa-award"></i> MÜDEK Akreditasyonu</span>
+                    </div>
+
+                    <div class="dept-pills">
+                        <span class="dept-tag">Bilgisayar Mühendisliği</span>
+                        <span class="dept-tag">Yazılım Mühendisliği</span>
+                        <span class="dept-tag">Elektrik-Elektronik</span>
+                        <span class="dept-tag">Endüstri Mühendisliği</span>
+                        <span class="dept-tag">İnşaat & Makine</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= 5. BÖLÜM: KTÜ TARİHÇESİ ================= -->
+        <section id="tarihce" class="section-container">
+            <div class="section-header">
+                <span class="sub-tag">Köklü Geçmiş, Aydınlık Gelecek</span>
+                <h2>KTÜ <span class="text-green">Tarihçesi</span></h2>
+            </div>
+
+            <div class="history-card">
+                <div class="history-timeline">
+                    <div class="timeline-item">
+                        <span class="year-pill">20 Mayıs 1955</span>
+                        <h4>Türkiye'nin 4. Üniversitesi Olarak Kuruluş</h4>
+                        <p>Karadeniz Teknik Üniversitesi, 20 Mayıs 1955 tarih ve 6594 sayılı kanunla İstanbul ve Ankara illeri dışında kurulan Türkiye'nin ilk üniversitesi olarak tarihe geçti.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="year-pill">2 Aralık 1963</span>
+                        <h4>Eğitim-Öğretime Başlangıç</h4>
+                        <p>Temel Bilimler, İnşaat-Mimarlık, Makine-Elektrik ve Orman Fakültelerinin kurulmasının ardından 2 Aralık 1963 tarihinde Esentepe'deki ilk binasında eğitim-öğretim faaliyetlerine başladı.</p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="year-pill">1966 - Günümüz</span>
+                        <h4>Kanuni Kampüsü ve Araştırma Üniversitesi Vizyonu</h4>
+                        <p>1966 yılında bugünkü eşsiz deniz manzaralı Kanuni Kampüsü'ne taşınan KTÜ; bugün 12 fakültesi, enstitüleri, yüksekokulları ve 250 bini aşkın mezunuyla Türkiye'nin öncü araştırma üniversitelerinden biri olarak bilim üretmeyi sürdürmektedir.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= 6. BÖLÜM: İLETİŞİM (FOOTER) ================= -->
+    <footer id="iletisim" class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo-badge">
+                    <img src="img/ktu-logo.png" alt="KTÜ Logosu" class="ktu-logo-img">
+                </div>
+                <h3>Karadeniz Teknik Üniversitesi</h3>
+                <p>Üniversite Mahallesi, Farabi Caddesi No:88<br>61080 Ortahisar / Trabzon, Türkiye</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Sayfa Bölümleri</h4>
+                <ul>
+                    <li><a href="#haberler">Haberler</a></li>
+                    <li><a href="#basarilar">Başarılarımız</a></li>
+                    <li><a href="#fakulteler">Fakültelerimiz</a></li>
+                    <li><a href="#tarihce">Tarihçemiz</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>İletişim Bilgileri</h4>
+                <p><i class="fa-solid fa-phone"></i> +90 (462) 377 30 00</p>
+                <p><i class="fa-solid fa-fax"></i> +90 (462) 325 32 05</p>
+                <p><i class="fa-solid fa-envelope"></i> iletisim@ktu.edu.tr</p>
+                <div class="social-pills">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Karadeniz Teknik Üniversitesi — Web Tasarımı Dersi Projesi</p>
+        </div>
+    </footer>
+
+</body>
+</html>
