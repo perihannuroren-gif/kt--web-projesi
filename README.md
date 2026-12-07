@@ -19,7 +19,7 @@ Hazır şablon kullanılmadı; tasarım sıfırdan yazıldı.
 ## Kütüphaneler / kaynaklar
 - **Yazı tipleri (Google Fonts):** Syne, Cormorant Garamond, Outfit, Plus Jakarta Sans
 - **İkon kütüphanesi:** Font Awesome 6.5.1
-- **Hero videosu (`video/ktu-video.mp4`):** Grup üyemiz Perihan Ören tarafından KTÜ kampüsünde yapılan özgün video çekimi.
+- **Hero videosu (`video/ktu-video.mp4`):** Grup üyemiz Perihan Ören tarafından KTÜ tanıtım videosunun bulunması.
 - **Görseller (`img/`):** Grup üyemiz Rumeysa Bahar Özdemircan tarafından çekilen KTÜ Kanuni Kampüsü fotoğrafları (`ktu-kopek.jpeg`, `ktu-kar.jpeg`, `senlik-alani.jpeg`, `kutuphane.jpeg`), KTÜ kurumsal logosu (`ktu-logo.png`) ve akademik başarı görseli (`fatih-gurcan.jpg`).
 - **Kurumsal içerik:** Karadeniz Teknik Üniversitesi (ktu.edu.tr)
 
